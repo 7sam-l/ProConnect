@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# Dynamic User Uploads (keep default images, ignore all custom uploads)
+backend/uploads/*
+# Exclude defaults from being ignored
+!backend/uploads/default.jpg
+!backend/uploads/female_profilePic.jpeg
+
+# Logs and environment files
+*.log
+.env
+.env.*
+.DS_Store

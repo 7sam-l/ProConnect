@@ -1,0 +1,92 @@
+POST http://localhost:9080/register HTTP/1.1
+content-Type: application/json
+
+{
+  "username": "Salomi",
+  "password": "Sam@123",
+  "email": "samlomi01@gmail.com",
+  "name": "Salomi"
+}
+
+
+###
+
+POST http://localhost:9090/login HTTP/1.1
+content-Type: application/json
+
+{
+  "email": "samlokhande33@gmail.com",
+  "password": "Samuel@123"
+}
+
+
+###
+
+GET http://localhost:9090/get_user_and_profile HTTP/1.1
+content-Type: application/json
+
+{
+  "token": "1fec40276d71da7795dd4031d0137cf9a33bfd7e2c0d8a5560c001391dc8c362"
+}
+
+###
+
+POST http://localhost:9090/update_profile_data HTTP/1.1
+content-Type: application/json
+
+{
+  "token": "2766b7ad6ddebf25a3ab3729159d2a2565209e73f01ccbe9532433a3e78d9535",
+  "currentPost": "SDE",
+  "pastWork": [{
+    "company": "Ernst & Young",
+    "position": "SDE",
+    "years":"1"
+  }],
+  "education":[{
+    "school": "SXHS",
+    "degree": "B.Sc",
+    "fieldOfStudy":"2023-2026"
+  }]
+}
+
+###
+
+POST http://localhost:9080/register HTTP/1.1
+content-Type: application/json
+
+{
+  "username": "aman",
+  "password": "Aman@123",
+  "email": "aman@gmail.com",
+  "name": "Aman Bhardwaj"
+}
+
+###
+GET http://localhost:9080/get_all_users
+
+###
+
+POST http://localhost:9090/update_profile_data HTTP/1.1
+content-Type: application/json
+
+{
+  "token": "2766b7ad6ddebf25a3ab3729159d2a2565209e73f01ccbe9532433a3e78d9535",
+  "bio": "Passionate Software Developer and AI enthusiast"
+}
+
+###
+POST http://localhost:9090/login HTTP/1.1
+content-Type: application/json
+
+{
+  "email": "salomi@gmail.com",
+  "password": "Salomi@123"
+}
+
+###
+POST http://localhost:9090/update_profile_picture HTTP/1.1
+content-Type: application/json 
+
+{
+  "pro"
+}
