@@ -16,12 +16,17 @@ app.use(userRoutes);
 app.use(express.static("uploads"));
 
 const start = async () => {
-  const connectDB = await mongoose.connect(
-    "mongodb+srv://samlokhande33_db_user:PUPIkSDleZSSefDy@proconnect.y5qxvvd.mongodb.net/?appName=ProConnect",
-  );
+  const mongoUri = process.env.MONGO_URI;
+  if (!mongoUri) {
+    console.error("Error: MONGO_URI environment variable is not defined in .env file.");
+    process.exit(1);
+  }
 
-  app.listen(9090, () => {
-    console.log("server is listening on port 9090");
+  const connectDB = await mongoose.connect(mongoUri);
+
+  const port = process.env.PORT || 9090;
+  app.listen(port, () => {
+    console.log(`server is listening on port ${port}`);
   });
 };
 
